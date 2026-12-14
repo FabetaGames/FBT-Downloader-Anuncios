@@ -1,0 +1,24 @@
+{
+  "anuncios": [
+    {
+      "imagem": "https://SEU-SITE.com/anuncios/musica.png",
+      "link": "https://afiliado-musica.com",
+      "peso": 2,
+      "tags": ["audio"]
+    },
+    {
+      "imagem": "https://SEU-SITE.com/anuncios/editor-video.gif",
+      "link": "https://afiliado-editor.com",
+      "tags": ["youtube", "video"]
+    },
+    {
+      "imagem": "https://SEU-SITE.com/anuncios/app-tiktok.png",
+      "link": "https://afiliado-tiktok.com",
+      "tags": ["tiktok", "instagram", "vertical"]
+    },
+    {
+      "imagem": "https://SEU-SITE.com/anuncios/geral.png",
+      "link": "https://patrocinador-geral.com"
+    }
+  ]
+}
