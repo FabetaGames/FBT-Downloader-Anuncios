@@ -1,3 +1,9 @@
 {
-  "anuncios": []
+  "anuncios": [
+    {
+      "imagem": "https://raw.githubusercontent.com/FabetaGames/FBT-Downloader-Anuncios/main/imagens/ofertas-do-dia.jpg",
+      "link": "https://asiafilm.org/4/6e7433d42dfccacb7f50d60d3a965e18",
+      "peso": 1
+    }
+  ]
 }
